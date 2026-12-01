@@ -8,8 +8,8 @@ from django.contrib.messages import constants as messages
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
-# The real secret key must never be pushed to GitHub.
-# On a real server, set the CLUBHUB_SECRET_KEY environment variable.
+
+
 SECRET_KEY = os.environ.get(
     "CLUBHUB_SECRET_KEY", "django-insecure-dev-only-key-change-me-in-production"
 )

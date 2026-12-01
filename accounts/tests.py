@@ -23,7 +23,7 @@ class SignUpTests(TestCase):
 
     def test_student_id_must_have_7_digits(self):
         response = self.client.post(reverse("accounts:signup"), self.data(student_id="12AB"))
-        self.assertContains(response, "exactly 7 digits")
+        self.assertContains(response, "must be 7 digits")
         self.assertFalse(User.objects.exists())
 
     def test_student_id_must_be_unique(self):
